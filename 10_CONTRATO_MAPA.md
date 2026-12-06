@@ -1,0 +1,2 @@
+# Contrato de datos de mapa
+JSON versionado. Coordenadas en píxeles lógicos. IDs únicos; rectángulos x,y,w,h; spawn de jugador por centro inferior, gotas por centro. Tipos permitidos platform, breakable, hidden, ladder. Validar números finitos, dimensiones positivas, límites, referencias, semilla y versión. El suelo es implícito. Ejemplo en examples/map.json; es ilustrativo, no un mapa certificado por simulación.

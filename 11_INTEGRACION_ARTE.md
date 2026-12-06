@@ -1,0 +1,4 @@
+# Integración de arte v2
+Usar assets/production/manifest.json como catálogo. SVG editables y PNG de animaciones de personajes; cargar spritesheets con frameWidth/frameHeight y origin declarados. Los fondos no tienen colisión. Repetir tiles de suelo/plataforma; usar hitboxes del gameplay, no del dibujo. Las gotas tienen seis radios físicos y cinco estados gráficos; interpolar squash/stretch. Los iconos son recursos gráficos, no texto. Mantener los SVG originales como referencia.
+## Estado
+Arte vectorial original generado por código, estilo cartoon simplificado. No constituye arte final aprobado: enemigos e iconos comparten plantillas, fondos son estilizados, faltan animaciones específicas de enemigos, cosméticos completos y revisión visual en juego. No afirmar que esos recursos están terminados.

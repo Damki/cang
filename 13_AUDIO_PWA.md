@@ -1,0 +1,3 @@
+# Audio y distribución
+Usa assets/audio/manifest.json como catálogo. Música OGG original sintetizada, 20 biomas y 5 temas adicionales; efectos separados. Carga diferida por bioma, desbloqueo por gesto, volumen música/efectos independiente, crossfade de 300 ms, pausa y recuperación sin duplicar instancias. Los bucles deben comprobarse auditivamente; no se garantiza continuidad perfecta. Si el navegador no decodifica OGG, generar AAC alternativo durante build.
+Copia assets/pwa al directorio público y adapta rutas del manifest al base de Vite. Genera service worker con precache versionado; prueba offline después de primera carga y actualizaciones sin pérdida de partida. Los iconos son de propósito any, no maskable.

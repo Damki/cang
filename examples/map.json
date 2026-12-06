@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "generatorVersion": 1,
+  "seed": "cang-demo-1",
+  "level": 1,
+  "biome": "pradera",
+  "width": 1280,
+  "height": 720,
+  "timeLimit": 60,
+  "playerSpawn": {
+    "x": 128,
+    "y": 672
+  },
+  "obstacles": [
+    {
+      "id": "p1",
+      "type": "platform",
+      "x": 448,
+      "y": 448,
+      "w": 256,
+      "h": 32
+    },
+    {
+      "id": "l1",
+      "type": "ladder",
+      "x": 480,
+      "y": 448,
+      "w": 48,
+      "h": 224
+    }
+  ],
+  "drops": [
+    {
+      "id": "d1",
+      "size": 3,
+      "x": 960,
+      "y": 200,
+      "vx": -150,
+      "vy": 0
+    }
+  ]
+}

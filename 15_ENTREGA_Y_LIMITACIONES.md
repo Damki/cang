@@ -1,0 +1,2 @@
+# Estado de entrega v4
+Paquete acumulativo de especificación y recursos, no videojuego ejecutable. Audio sintetizado original de referencia funcional; requiere mezcla y escucha. Iconos PWA derivados del retrato existente. Umbrales de logros propuestos y sujetos a balance. No se han ejecutado pruebas del juego, porque aún no existe código implementado. Pendientes: integración, revisión artística, traducciones completas de contenido y validación de dispositivos.

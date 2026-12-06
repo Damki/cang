@@ -1,0 +1,102 @@
+[
+  {
+    "id": "pradera",
+    "index": 0,
+    "music": "music/pradera"
+  },
+  {
+    "id": "bosque",
+    "index": 1,
+    "music": "music/bosque"
+  },
+  {
+    "id": "aldea",
+    "index": 2,
+    "music": "music/aldea"
+  },
+  {
+    "id": "jardin_lunar",
+    "index": 3,
+    "music": "music/jardin_lunar"
+  },
+  {
+    "id": "puerto",
+    "index": 4,
+    "music": "music/puerto"
+  },
+  {
+    "id": "biblioteca",
+    "index": 5,
+    "music": "music/biblioteca"
+  },
+  {
+    "id": "minas",
+    "index": 6,
+    "music": "music/minas"
+  },
+  {
+    "id": "desierto",
+    "index": 7,
+    "music": "music/desierto"
+  },
+  {
+    "id": "oasis",
+    "index": 8,
+    "music": "music/oasis"
+  },
+  {
+    "id": "ruinas",
+    "index": 9,
+    "music": "music/ruinas"
+  },
+  {
+    "id": "selva",
+    "index": 10,
+    "music": "music/selva"
+  },
+  {
+    "id": "pantano",
+    "index": 11,
+    "music": "music/pantano"
+  },
+  {
+    "id": "montana",
+    "index": 12,
+    "music": "music/montana"
+  },
+  {
+    "id": "glaciar",
+    "index": 13,
+    "music": "music/glaciar"
+  },
+  {
+    "id": "volcan",
+    "index": 14,
+    "music": "music/volcan"
+  },
+  {
+    "id": "nubes",
+    "index": 15,
+    "music": "music/nubes"
+  },
+  {
+    "id": "castillo",
+    "index": 16,
+    "music": "music/castillo"
+  },
+  {
+    "id": "cristales",
+    "index": 17,
+    "music": "music/cristales"
+  },
+  {
+    "id": "astral",
+    "index": 18,
+    "music": "music/astral"
+  },
+  {
+    "id": "reino_ancestral",
+    "index": 19,
+    "music": "music/reino_ancestral"
+  }
+]

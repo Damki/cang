@@ -1,0 +1,287 @@
+{
+  "music/pradera": {
+    "path": "assets/audio/music/pradera.ogg",
+    "loop": true,
+    "duration": 20.86956916099773
+  },
+  "music/bosque": {
+    "path": "assets/audio/music/bosque.ogg",
+    "loop": true,
+    "duration": 19.2
+  },
+  "music/aldea": {
+    "path": "assets/audio/music/aldea.ogg",
+    "loop": true,
+    "duration": 17.77777777777778
+  },
+  "music/jardin_lunar": {
+    "path": "assets/audio/music/jardin_lunar.ogg",
+    "loop": true,
+    "duration": 16.55174603174603
+  },
+  "music/puerto": {
+    "path": "assets/audio/music/puerto.ogg",
+    "loop": true,
+    "duration": 15.483854875283447
+  },
+  "music/biblioteca": {
+    "path": "assets/audio/music/biblioteca.ogg",
+    "loop": true,
+    "duration": 14.545442176870749
+  },
+  "music/minas": {
+    "path": "assets/audio/music/minas.ogg",
+    "loop": true,
+    "duration": 13.714285714285714
+  },
+  "music/desierto": {
+    "path": "assets/audio/music/desierto.ogg",
+    "loop": true,
+    "duration": 20.86956916099773
+  },
+  "music/oasis": {
+    "path": "assets/audio/music/oasis.ogg",
+    "loop": true,
+    "duration": 19.2
+  },
+  "music/ruinas": {
+    "path": "assets/audio/music/ruinas.ogg",
+    "loop": true,
+    "duration": 17.77777777777778
+  },
+  "music/selva": {
+    "path": "assets/audio/music/selva.ogg",
+    "loop": true,
+    "duration": 16.55174603174603
+  },
+  "music/pantano": {
+    "path": "assets/audio/music/pantano.ogg",
+    "loop": true,
+    "duration": 15.483854875283447
+  },
+  "music/montana": {
+    "path": "assets/audio/music/montana.ogg",
+    "loop": true,
+    "duration": 14.545442176870749
+  },
+  "music/glaciar": {
+    "path": "assets/audio/music/glaciar.ogg",
+    "loop": true,
+    "duration": 13.714285714285714
+  },
+  "music/volcan": {
+    "path": "assets/audio/music/volcan.ogg",
+    "loop": true,
+    "duration": 20.86956916099773
+  },
+  "music/nubes": {
+    "path": "assets/audio/music/nubes.ogg",
+    "loop": true,
+    "duration": 19.2
+  },
+  "music/castillo": {
+    "path": "assets/audio/music/castillo.ogg",
+    "loop": true,
+    "duration": 17.77777777777778
+  },
+  "music/cristales": {
+    "path": "assets/audio/music/cristales.ogg",
+    "loop": true,
+    "duration": 16.55174603174603
+  },
+  "music/astral": {
+    "path": "assets/audio/music/astral.ogg",
+    "loop": true,
+    "duration": 15.483854875283447
+  },
+  "music/reino_ancestral": {
+    "path": "assets/audio/music/reino_ancestral.ogg",
+    "loop": true,
+    "duration": 14.545442176870749
+  },
+  "music/menu": {
+    "path": "assets/audio/music/menu.ogg",
+    "loop": true,
+    "duration": 13.714285714285714
+  },
+  "music/miniboss": {
+    "path": "assets/audio/music/miniboss.ogg",
+    "loop": true,
+    "duration": 14.545442176870749
+  },
+  "music/boss": {
+    "path": "assets/audio/music/boss.ogg",
+    "loop": true,
+    "duration": 14.545442176870749
+  },
+  "music/victory": {
+    "path": "assets/audio/music/victory.ogg",
+    "loop": false,
+    "duration": 19.2
+  },
+  "music/defeat": {
+    "path": "assets/audio/music/defeat.ogg",
+    "loop": false,
+    "duration": 19.2
+  },
+  "sfx/fire": {
+    "path": "assets/audio/sfx/fire.ogg",
+    "loop": false,
+    "duration": 0.18
+  },
+  "sfx/hit": {
+    "path": "assets/audio/sfx/hit.ogg",
+    "loop": false,
+    "duration": 0.26997732426303855
+  },
+  "sfx/split": {
+    "path": "assets/audio/sfx/split.ogg",
+    "loop": false,
+    "duration": 0.36
+  },
+  "sfx/splash": {
+    "path": "assets/audio/sfx/splash.ogg",
+    "loop": false,
+    "duration": 0.44997732426303855
+  },
+  "sfx/climb": {
+    "path": "assets/audio/sfx/climb.ogg",
+    "loop": false,
+    "duration": 0.18
+  },
+  "sfx/pickup": {
+    "path": "assets/audio/sfx/pickup.ogg",
+    "loop": false,
+    "duration": 0.26997732426303855
+  },
+  "sfx/shield": {
+    "path": "assets/audio/sfx/shield.ogg",
+    "loop": false,
+    "duration": 0.36
+  },
+  "sfx/freeze": {
+    "path": "assets/audio/sfx/freeze.ogg",
+    "loop": false,
+    "duration": 0.44997732426303855
+  },
+  "sfx/slow": {
+    "path": "assets/audio/sfx/slow.ogg",
+    "loop": false,
+    "duration": 0.18
+  },
+  "sfx/dynamite": {
+    "path": "assets/audio/sfx/dynamite.ogg",
+    "loop": false,
+    "duration": 0.26997732426303855
+  },
+  "sfx/heal": {
+    "path": "assets/audio/sfx/heal.ogg",
+    "loop": false,
+    "duration": 0.36
+  },
+  "sfx/skill": {
+    "path": "assets/audio/sfx/skill.ogg",
+    "loop": false,
+    "duration": 0.44997732426303855
+  },
+  "sfx/damage": {
+    "path": "assets/audio/sfx/damage.ogg",
+    "loop": false,
+    "duration": 0.18
+  },
+  "sfx/death": {
+    "path": "assets/audio/sfx/death.ogg",
+    "loop": false,
+    "duration": 0.26997732426303855
+  },
+  "sfx/win": {
+    "path": "assets/audio/sfx/win.ogg",
+    "loop": false,
+    "duration": 0.36
+  },
+  "sfx/lose": {
+    "path": "assets/audio/sfx/lose.ogg",
+    "loop": false,
+    "duration": 0.44997732426303855
+  },
+  "sfx/click": {
+    "path": "assets/audio/sfx/click.ogg",
+    "loop": false,
+    "duration": 0.18
+  },
+  "sfx/confirm": {
+    "path": "assets/audio/sfx/confirm.ogg",
+    "loop": false,
+    "duration": 0.26997732426303855
+  },
+  "sfx/error": {
+    "path": "assets/audio/sfx/error.ogg",
+    "loop": false,
+    "duration": 0.36
+  },
+  "sfx/purchase": {
+    "path": "assets/audio/sfx/purchase.ogg",
+    "loop": false,
+    "duration": 0.44997732426303855
+  },
+  "sfx/unlock": {
+    "path": "assets/audio/sfx/unlock.ogg",
+    "loop": false,
+    "duration": 0.18
+  },
+  "sfx/achievement": {
+    "path": "assets/audio/sfx/achievement.ogg",
+    "loop": false,
+    "duration": 0.26997732426303855
+  },
+  "sfx/countdown": {
+    "path": "assets/audio/sfx/countdown.ogg",
+    "loop": false,
+    "duration": 0.36
+  },
+  "sfx/boss_warning": {
+    "path": "assets/audio/sfx/boss_warning.ogg",
+    "loop": false,
+    "duration": 0.44997732426303855
+  },
+  "sfx/pause": {
+    "path": "assets/audio/sfx/pause.ogg",
+    "loop": false,
+    "duration": 0.18
+  },
+  "sfx/resume": {
+    "path": "assets/audio/sfx/resume.ogg",
+    "loop": false,
+    "duration": 0.26997732426303855
+  },
+  "sfx/coin": {
+    "path": "assets/audio/sfx/coin.ogg",
+    "loop": false,
+    "duration": 0.36
+  },
+  "sfx/gem": {
+    "path": "assets/audio/sfx/gem.ogg",
+    "loop": false,
+    "duration": 0.44997732426303855
+  },
+  "sfx/laser": {
+    "path": "assets/audio/sfx/laser.ogg",
+    "loop": false,
+    "duration": 0.18
+  },
+  "sfx/harpoon": {
+    "path": "assets/audio/sfx/harpoon.ogg",
+    "loop": false,
+    "duration": 0.26997732426303855
+  },
+  "sfx/enemy_attack": {
+    "path": "assets/audio/sfx/enemy_attack.ogg",
+    "loop": false,
+    "duration": 0.36
+  },
+  "sfx/enemy_death": {
+    "path": "assets/audio/sfx/enemy_death.ogg",
+    "loop": false,
+    "duration": 0.44997732426303855
+  }
+}

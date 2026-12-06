@@ -1,0 +1,13 @@
+# Núcleo jugable
+Simulación fija 60 Hz independiente del render. Arena x=0..1280, y=64..672; suelo y=672. Personaje hitbox 32×48, velocidad base 280 px/s, escalada 170. Gravedad gotas 1200 px/s². Parámetros iniciales ajustables. No salto; escaleras conectan superficies transitables. Disparo vertical desde arma; arpón crece a 850 px/s y colisiona por toda su longitud; desaparece al impactar o alcanzar techo/sólido. Arpón adhesivo persiste 2 s; doble arpón permite dos activos; ráfaga usa proyectiles. Armas especiales: pulso vertical, rayo perforante limitado, arpón triple vertical; legendarias con efectos originales sin romper dirección vertical. Daño modifica resistencia de bloques y jefes; gotas normales siempre se dividen con un impacto válido.
+| Tamaño | Radio | vx absoluto | altura rebote | coste árbol |
+|---|---:|---:|---:|---:|
+| 1 | 10 | 210 | 65 | 1 |
+| 2 | 18 | 180 | 130 | 3 |
+| 3 | 28 | 150 | 220 | 7 |
+| 4 | 42 | 120 | 320 | 15 |
+| 5 | 58 | 100 | 400 | 31 |
+| 6 | 76 | 85 | 470 | 63 |
+Rebote vertical = -sqrt(2*g*h); paredes invierten vx, techo invierte vy hacia abajo. Colisión circular, deformación visual sin cambiar hitbox. División genera dos hijas de tamaño inferior con vx opuestos; tamaño 1 desaparece. Resolver nacimientos sin solapamiento sólido; cola de nacimientos pendiente incluida en victoria y guardado. CCD/subpasos; no tunneling. Gotas no chocan entre sí. Daño al jugador: perder un corazón, invulnerabilidad 1.5 s, retroceso limitado; salud cero derrota. Tiempo cero derrota. Victoria cuando no quedan gotas ni nacimientos pendientes ni objetivo de jefe. Reiniciar mismo mapa y semilla, sin duplicar recompensas.
+Power-ups: escudo de un impacto, congelación 5 s, ralentización 8 s, dinamita que convierte gotas en descendientes mínimos respetando límite activo mediante cola, corazón/vida extra, comida/puntos, armas, invulnerabilidad, imán, velocidad, multiplicador y carga de habilidad. Duraciones configurables, acumulación por renovación con tope 2× duración base; efectos distintos compatibles. Drops por RNG persistente; no aparecer dentro de sólidos. Criaturas neutrales dan puntos o alteran rutas; hostiles tienen patrones telegrafiados y daño por contacto. Minijefe cada múltiplo de 5 no divisible por 10; jefe cada 10. Jefes generan gotas normales con límite de población; fases y ataques anticipados; sin tipos elementales de gotas.
+Puntos base por tamaño: 100, 150, 200, 300, 450, 600; combo por impactos en ventana 2 s hasta ×5; bonus tiempo restante, precisión y sin daño. Registrar disparos y aciertos; recompensas una vez por intento completado.

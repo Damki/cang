@@ -1,0 +1,702 @@
+[
+  {
+    "id": "levels_01",
+    "metric": "levels",
+    "threshold": 1,
+    "rewardGold": 50,
+    "rewardGems": 0
+  },
+  {
+    "id": "levels_02",
+    "metric": "levels",
+    "threshold": 5,
+    "rewardGold": 100,
+    "rewardGems": 0
+  },
+  {
+    "id": "levels_03",
+    "metric": "levels",
+    "threshold": 10,
+    "rewardGold": 150,
+    "rewardGems": 0
+  },
+  {
+    "id": "levels_04",
+    "metric": "levels",
+    "threshold": 20,
+    "rewardGold": 200,
+    "rewardGems": 0
+  },
+  {
+    "id": "levels_05",
+    "metric": "levels",
+    "threshold": 40,
+    "rewardGold": 250,
+    "rewardGems": 0
+  },
+  {
+    "id": "levels_06",
+    "metric": "levels",
+    "threshold": 60,
+    "rewardGold": 300,
+    "rewardGems": 0
+  },
+  {
+    "id": "levels_07",
+    "metric": "levels",
+    "threshold": 100,
+    "rewardGold": 350,
+    "rewardGems": 0
+  },
+  {
+    "id": "levels_08",
+    "metric": "levels",
+    "threshold": 200,
+    "rewardGold": 400,
+    "rewardGems": 1
+  },
+  {
+    "id": "levels_09",
+    "metric": "levels",
+    "threshold": 500,
+    "rewardGold": 450,
+    "rewardGems": 1
+  },
+  {
+    "id": "levels_10",
+    "metric": "levels",
+    "threshold": 1000,
+    "rewardGold": 500,
+    "rewardGems": 1
+  },
+  {
+    "id": "drops_01",
+    "metric": "drops",
+    "threshold": 10,
+    "rewardGold": 50,
+    "rewardGems": 0
+  },
+  {
+    "id": "drops_02",
+    "metric": "drops",
+    "threshold": 50,
+    "rewardGold": 100,
+    "rewardGems": 0
+  },
+  {
+    "id": "drops_03",
+    "metric": "drops",
+    "threshold": 100,
+    "rewardGold": 150,
+    "rewardGems": 0
+  },
+  {
+    "id": "drops_04",
+    "metric": "drops",
+    "threshold": 250,
+    "rewardGold": 200,
+    "rewardGems": 0
+  },
+  {
+    "id": "drops_05",
+    "metric": "drops",
+    "threshold": 500,
+    "rewardGold": 250,
+    "rewardGems": 0
+  },
+  {
+    "id": "drops_06",
+    "metric": "drops",
+    "threshold": 1000,
+    "rewardGold": 300,
+    "rewardGems": 0
+  },
+  {
+    "id": "drops_07",
+    "metric": "drops",
+    "threshold": 2500,
+    "rewardGold": 350,
+    "rewardGems": 0
+  },
+  {
+    "id": "drops_08",
+    "metric": "drops",
+    "threshold": 5000,
+    "rewardGold": 400,
+    "rewardGems": 1
+  },
+  {
+    "id": "drops_09",
+    "metric": "drops",
+    "threshold": 10000,
+    "rewardGold": 450,
+    "rewardGems": 1
+  },
+  {
+    "id": "drops_10",
+    "metric": "drops",
+    "threshold": 25000,
+    "rewardGold": 500,
+    "rewardGems": 1
+  },
+  {
+    "id": "combo_01",
+    "metric": "combo",
+    "threshold": 2,
+    "rewardGold": 50,
+    "rewardGems": 0
+  },
+  {
+    "id": "combo_02",
+    "metric": "combo",
+    "threshold": 3,
+    "rewardGold": 100,
+    "rewardGems": 0
+  },
+  {
+    "id": "combo_03",
+    "metric": "combo",
+    "threshold": 4,
+    "rewardGold": 150,
+    "rewardGems": 0
+  },
+  {
+    "id": "combo_04",
+    "metric": "combo",
+    "threshold": 5,
+    "rewardGold": 200,
+    "rewardGems": 0
+  },
+  {
+    "id": "combo_05",
+    "metric": "combo",
+    "threshold": 6,
+    "rewardGold": 250,
+    "rewardGems": 0
+  },
+  {
+    "id": "combo_06",
+    "metric": "combo",
+    "threshold": 8,
+    "rewardGold": 300,
+    "rewardGems": 0
+  },
+  {
+    "id": "combo_07",
+    "metric": "combo",
+    "threshold": 10,
+    "rewardGold": 350,
+    "rewardGems": 0
+  },
+  {
+    "id": "combo_08",
+    "metric": "combo",
+    "threshold": 15,
+    "rewardGold": 400,
+    "rewardGems": 1
+  },
+  {
+    "id": "combo_09",
+    "metric": "combo",
+    "threshold": 20,
+    "rewardGold": 450,
+    "rewardGems": 1
+  },
+  {
+    "id": "combo_10",
+    "metric": "combo",
+    "threshold": 30,
+    "rewardGold": 500,
+    "rewardGems": 1
+  },
+  {
+    "id": "score_01",
+    "metric": "score",
+    "threshold": 1000,
+    "rewardGold": 50,
+    "rewardGems": 0
+  },
+  {
+    "id": "score_02",
+    "metric": "score",
+    "threshold": 5000,
+    "rewardGold": 100,
+    "rewardGems": 0
+  },
+  {
+    "id": "score_03",
+    "metric": "score",
+    "threshold": 10000,
+    "rewardGold": 150,
+    "rewardGems": 0
+  },
+  {
+    "id": "score_04",
+    "metric": "score",
+    "threshold": 25000,
+    "rewardGold": 200,
+    "rewardGems": 0
+  },
+  {
+    "id": "score_05",
+    "metric": "score",
+    "threshold": 50000,
+    "rewardGold": 250,
+    "rewardGems": 0
+  },
+  {
+    "id": "score_06",
+    "metric": "score",
+    "threshold": 100000,
+    "rewardGold": 300,
+    "rewardGems": 0
+  },
+  {
+    "id": "score_07",
+    "metric": "score",
+    "threshold": 250000,
+    "rewardGold": 350,
+    "rewardGems": 0
+  },
+  {
+    "id": "score_08",
+    "metric": "score",
+    "threshold": 500000,
+    "rewardGold": 400,
+    "rewardGems": 1
+  },
+  {
+    "id": "score_09",
+    "metric": "score",
+    "threshold": 1000000,
+    "rewardGold": 450,
+    "rewardGems": 1
+  },
+  {
+    "id": "score_10",
+    "metric": "score",
+    "threshold": 2500000,
+    "rewardGold": 500,
+    "rewardGems": 1
+  },
+  {
+    "id": "flawless_01",
+    "metric": "flawless",
+    "threshold": 1,
+    "rewardGold": 50,
+    "rewardGems": 0
+  },
+  {
+    "id": "flawless_02",
+    "metric": "flawless",
+    "threshold": 2,
+    "rewardGold": 100,
+    "rewardGems": 0
+  },
+  {
+    "id": "flawless_03",
+    "metric": "flawless",
+    "threshold": 5,
+    "rewardGold": 150,
+    "rewardGems": 0
+  },
+  {
+    "id": "flawless_04",
+    "metric": "flawless",
+    "threshold": 10,
+    "rewardGold": 200,
+    "rewardGems": 0
+  },
+  {
+    "id": "flawless_05",
+    "metric": "flawless",
+    "threshold": 20,
+    "rewardGold": 250,
+    "rewardGems": 0
+  },
+  {
+    "id": "flawless_06",
+    "metric": "flawless",
+    "threshold": 30,
+    "rewardGold": 300,
+    "rewardGems": 0
+  },
+  {
+    "id": "flawless_07",
+    "metric": "flawless",
+    "threshold": 50,
+    "rewardGold": 350,
+    "rewardGems": 0
+  },
+  {
+    "id": "flawless_08",
+    "metric": "flawless",
+    "threshold": 100,
+    "rewardGold": 400,
+    "rewardGems": 1
+  },
+  {
+    "id": "flawless_09",
+    "metric": "flawless",
+    "threshold": 200,
+    "rewardGold": 450,
+    "rewardGems": 1
+  },
+  {
+    "id": "flawless_10",
+    "metric": "flawless",
+    "threshold": 500,
+    "rewardGold": 500,
+    "rewardGems": 1
+  },
+  {
+    "id": "bosses_01",
+    "metric": "bosses",
+    "threshold": 1,
+    "rewardGold": 50,
+    "rewardGems": 0
+  },
+  {
+    "id": "bosses_02",
+    "metric": "bosses",
+    "threshold": 2,
+    "rewardGold": 100,
+    "rewardGems": 0
+  },
+  {
+    "id": "bosses_03",
+    "metric": "bosses",
+    "threshold": 5,
+    "rewardGold": 150,
+    "rewardGems": 0
+  },
+  {
+    "id": "bosses_04",
+    "metric": "bosses",
+    "threshold": 10,
+    "rewardGold": 200,
+    "rewardGems": 0
+  },
+  {
+    "id": "bosses_05",
+    "metric": "bosses",
+    "threshold": 20,
+    "rewardGold": 250,
+    "rewardGems": 0
+  },
+  {
+    "id": "bosses_06",
+    "metric": "bosses",
+    "threshold": 30,
+    "rewardGold": 300,
+    "rewardGems": 0
+  },
+  {
+    "id": "bosses_07",
+    "metric": "bosses",
+    "threshold": 50,
+    "rewardGold": 350,
+    "rewardGems": 0
+  },
+  {
+    "id": "bosses_08",
+    "metric": "bosses",
+    "threshold": 100,
+    "rewardGold": 400,
+    "rewardGems": 1
+  },
+  {
+    "id": "bosses_09",
+    "metric": "bosses",
+    "threshold": 200,
+    "rewardGold": 450,
+    "rewardGems": 1
+  },
+  {
+    "id": "bosses_10",
+    "metric": "bosses",
+    "threshold": 500,
+    "rewardGold": 500,
+    "rewardGems": 1
+  },
+  {
+    "id": "daily_01",
+    "metric": "daily",
+    "threshold": 1,
+    "rewardGold": 50,
+    "rewardGems": 0
+  },
+  {
+    "id": "daily_02",
+    "metric": "daily",
+    "threshold": 3,
+    "rewardGold": 100,
+    "rewardGems": 0
+  },
+  {
+    "id": "daily_03",
+    "metric": "daily",
+    "threshold": 7,
+    "rewardGold": 150,
+    "rewardGems": 0
+  },
+  {
+    "id": "daily_04",
+    "metric": "daily",
+    "threshold": 15,
+    "rewardGold": 200,
+    "rewardGems": 0
+  },
+  {
+    "id": "daily_05",
+    "metric": "daily",
+    "threshold": 30,
+    "rewardGold": 250,
+    "rewardGems": 0
+  },
+  {
+    "id": "daily_06",
+    "metric": "daily",
+    "threshold": 60,
+    "rewardGold": 300,
+    "rewardGems": 0
+  },
+  {
+    "id": "daily_07",
+    "metric": "daily",
+    "threshold": 90,
+    "rewardGold": 350,
+    "rewardGems": 0
+  },
+  {
+    "id": "daily_08",
+    "metric": "daily",
+    "threshold": 120,
+    "rewardGold": 400,
+    "rewardGems": 1
+  },
+  {
+    "id": "daily_09",
+    "metric": "daily",
+    "threshold": 180,
+    "rewardGold": 450,
+    "rewardGems": 1
+  },
+  {
+    "id": "daily_10",
+    "metric": "daily",
+    "threshold": 365,
+    "rewardGold": 500,
+    "rewardGems": 1
+  },
+  {
+    "id": "weekly_01",
+    "metric": "weekly",
+    "threshold": 1,
+    "rewardGold": 50,
+    "rewardGems": 0
+  },
+  {
+    "id": "weekly_02",
+    "metric": "weekly",
+    "threshold": 2,
+    "rewardGold": 100,
+    "rewardGems": 0
+  },
+  {
+    "id": "weekly_03",
+    "metric": "weekly",
+    "threshold": 4,
+    "rewardGold": 150,
+    "rewardGems": 0
+  },
+  {
+    "id": "weekly_04",
+    "metric": "weekly",
+    "threshold": 8,
+    "rewardGold": 200,
+    "rewardGems": 0
+  },
+  {
+    "id": "weekly_05",
+    "metric": "weekly",
+    "threshold": 12,
+    "rewardGold": 250,
+    "rewardGems": 0
+  },
+  {
+    "id": "weekly_06",
+    "metric": "weekly",
+    "threshold": 16,
+    "rewardGold": 300,
+    "rewardGems": 0
+  },
+  {
+    "id": "weekly_07",
+    "metric": "weekly",
+    "threshold": 24,
+    "rewardGold": 350,
+    "rewardGems": 0
+  },
+  {
+    "id": "weekly_08",
+    "metric": "weekly",
+    "threshold": 32,
+    "rewardGold": 400,
+    "rewardGems": 1
+  },
+  {
+    "id": "weekly_09",
+    "metric": "weekly",
+    "threshold": 40,
+    "rewardGold": 450,
+    "rewardGems": 1
+  },
+  {
+    "id": "weekly_10",
+    "metric": "weekly",
+    "threshold": 52,
+    "rewardGold": 500,
+    "rewardGems": 1
+  },
+  {
+    "id": "purchases_01",
+    "metric": "purchases",
+    "threshold": 1,
+    "rewardGold": 50,
+    "rewardGems": 0
+  },
+  {
+    "id": "purchases_02",
+    "metric": "purchases",
+    "threshold": 2,
+    "rewardGold": 100,
+    "rewardGems": 0
+  },
+  {
+    "id": "purchases_03",
+    "metric": "purchases",
+    "threshold": 3,
+    "rewardGold": 150,
+    "rewardGems": 0
+  },
+  {
+    "id": "purchases_04",
+    "metric": "purchases",
+    "threshold": 5,
+    "rewardGold": 200,
+    "rewardGems": 0
+  },
+  {
+    "id": "purchases_05",
+    "metric": "purchases",
+    "threshold": 10,
+    "rewardGold": 250,
+    "rewardGems": 0
+  },
+  {
+    "id": "purchases_06",
+    "metric": "purchases",
+    "threshold": 15,
+    "rewardGold": 300,
+    "rewardGems": 0
+  },
+  {
+    "id": "purchases_07",
+    "metric": "purchases",
+    "threshold": 20,
+    "rewardGold": 350,
+    "rewardGems": 0
+  },
+  {
+    "id": "purchases_08",
+    "metric": "purchases",
+    "threshold": 30,
+    "rewardGold": 400,
+    "rewardGems": 1
+  },
+  {
+    "id": "purchases_09",
+    "metric": "purchases",
+    "threshold": 40,
+    "rewardGold": 450,
+    "rewardGems": 1
+  },
+  {
+    "id": "purchases_10",
+    "metric": "purchases",
+    "threshold": 50,
+    "rewardGold": 500,
+    "rewardGems": 1
+  },
+  {
+    "id": "weaponUpgrades_01",
+    "metric": "weaponUpgrades",
+    "threshold": 1,
+    "rewardGold": 50,
+    "rewardGems": 0
+  },
+  {
+    "id": "weaponUpgrades_02",
+    "metric": "weaponUpgrades",
+    "threshold": 2,
+    "rewardGold": 100,
+    "rewardGems": 0
+  },
+  {
+    "id": "weaponUpgrades_03",
+    "metric": "weaponUpgrades",
+    "threshold": 3,
+    "rewardGold": 150,
+    "rewardGems": 0
+  },
+  {
+    "id": "weaponUpgrades_04",
+    "metric": "weaponUpgrades",
+    "threshold": 5,
+    "rewardGold": 200,
+    "rewardGems": 0
+  },
+  {
+    "id": "weaponUpgrades_05",
+    "metric": "weaponUpgrades",
+    "threshold": 10,
+    "rewardGold": 250,
+    "rewardGems": 0
+  },
+  {
+    "id": "weaponUpgrades_06",
+    "metric": "weaponUpgrades",
+    "threshold": 15,
+    "rewardGold": 300,
+    "rewardGems": 0
+  },
+  {
+    "id": "weaponUpgrades_07",
+    "metric": "weaponUpgrades",
+    "threshold": 20,
+    "rewardGold": 350,
+    "rewardGems": 0
+  },
+  {
+    "id": "weaponUpgrades_08",
+    "metric": "weaponUpgrades",
+    "threshold": 30,
+    "rewardGold": 400,
+    "rewardGems": 1
+  },
+  {
+    "id": "weaponUpgrades_09",
+    "metric": "weaponUpgrades",
+    "threshold": 40,
+    "rewardGold": 450,
+    "rewardGems": 1
+  },
+  {
+    "id": "weaponUpgrades_10",
+    "metric": "weaponUpgrades",
+    "threshold": 50,
+    "rewardGold": 500,
+    "rewardGems": 1
+  }
+]
